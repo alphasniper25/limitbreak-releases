@@ -1,8 +1,14 @@
 # Limit Break — sideload test channel
 
+## 2.68.0 (build 268)
+- New Home tab (now the launch screen): calories EATEN (from logged meals, Health Connect nutrition fallback, never summed together) and calories BURNED (Health Connect total calories, active fallback) with a balance line; updates on every save/resume/sync.
+- Samsung Health connection through Health Connect (read-only): new READ_TOTAL_CALORIES_BURNED / READ_ACTIVE_CALORIES_BURNED / READ_NUTRITION permissions; "Connect Samsung Health" / "Sync calories now" on Home. The proprietary Samsung Health Data SDK is not available in this environment — clearly marked stub with integration steps in SamsungHealthBridge.kt and docs/SAMSUNG_HEALTH.md.
+- Simplified navigation, no feature removed: one grouped "All systems" directory replaces the flat directory, the Settings page grid and the Quests care grid; header gear opens the directory; duplicate pages folded (Skill tree, Achievements & titles, Recovery journal, Profile preferences).
+- Fixes: meal photo diary order within a day (was random UUID order); movement missions hint pointed at the removed Player tab; Movement widget opened the System dashboard instead of Health.
+- 399 unit tests / 0 failures, lint 0 errors.
+
 ## 2.67.0 (build 267)
-- Fixes the meals display order: MEAL HISTORY (Nutrition tab) listed today's meals in the random order of their UUID primary keys (e.g. Lunch, Snack, Dinner, Breakfast). Meals are now returned and displayed in chronological meal order (breakfast, lunch, dinner, snack) and the meal-photo link chips follow the same order.
-- Adds a Robolectric/DB regression test covering store order and the rendered Nutrition tab (row order, kcal total, meal count, row details).
+- Fixes the meals display order: MEAL HISTORY now lists breakfast, lunch, dinner and snack in meal order instead of random UUID order.
 
 ## 2.66.0 (build 266)
 - Fixes the rank sigil display: complete hexagonal badge, centred rank letter, multi-letter ranks fit, long rank names abbreviated.
