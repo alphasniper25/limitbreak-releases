@@ -1,9 +1,11 @@
 # Limit Break — sideload test channel
 
+## 2.66.0 (build 266)
+- Fixes the rank sigil display: the hexagonal badge is now drawn complete (its bottom point was clipped by the canvas), the rank letter is centred, multi-letter ranks (SS, SSS, EX) fit inside the badge and long rank names (TRANSCENDENCE) are abbreviated to two letters with the full name kept for accessibility.
+- Adds a Robolectric render regression test for the rank sigil and dashboard identity card.
+
 ## 2.65.0 (build 265)
-- Fixes the onboarding questionnaire where most question labels were invisible: the V5 root now provides the palette text colour (MaterialTheme does not set LocalContentColor, so the transparent Scaffold fell back to black-on-dark). Chip option rows now wrap so no option is clipped.
-- Adds a Robolectric render regression test for the questionnaire (first/last/conditional questions, pixel contrast).
-- Includes the 2.64 sideload auto-updater (GitHub Releases channel `limitbreak-test-experimental`).
+- Fixes the onboarding questionnaire where most question labels were invisible (root content colour) and chip option rows clipped on narrow screens.
 
 ## 2.64.0 (build 264)
 - Adds the in-app auto-updater mirroring TankForge.
