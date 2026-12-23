@@ -1,5 +1,9 @@
 # Limit Break — sideload test channel
 
+## 2.69.0 (build 269)
+- Visual kit applied: Home rebuilt — rank crest + XP rail identity row, Today score (weighted, unknown components excluded) with 7-day week strip, compact calories eaten/burned panel (Samsung Health via Health Connect), one next-action hero card (quest → care → plan complete) with kit crystal art, routine strip (Log meal · Brush AM/PM one-tap · Bedtime).
+- Five tabs in kit order Home · Quests · Training · Nutrition · System with kit icons; header chevron brand mark and Space Grotesk display wordmark; Tabler MIT + Space Grotesk OFL notices shipped offline.
+- No feature removed: System dashboard, grouped All systems directory, Health/Samsung Health, widgets, all pages unchanged.
 ## 2.68.0 (build 268)
 - New Home tab (now the launch screen): calories EATEN (from logged meals, Health Connect nutrition fallback, never summed together) and calories BURNED (Health Connect total calories, active fallback) with a balance line; updates on every save/resume/sync.
 - Samsung Health connection through Health Connect (read-only): new READ_TOTAL_CALORIES_BURNED / READ_ACTIVE_CALORIES_BURNED / READ_NUTRITION permissions; "Connect Samsung Health" / "Sync calories now" on Home. The proprietary Samsung Health Data SDK is not available in this environment — clearly marked stub with integration steps in SamsungHealthBridge.kt and docs/SAMSUNG_HEALTH.md.
