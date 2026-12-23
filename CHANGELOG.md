@@ -1,5 +1,10 @@
 # Limit Break — sideload test channel
 
+## 2.70.0 (build 270)
+- New home-screen panel: Routine widget — Brush AM · Brush PM · Going to bed · I'm awake; taps save immediately without opening the app, repeated taps that would duplicate a record are ignored.
+- Widget polish: shared kit card layout, Daily Quests shows "Meals logged today", Sleep shows "Last sleep: Xh Ym".
+- Fix: widgets now stay in sync — a tap on the Routine, Sleep, Nutrition quick-entry or Daily Quests widget refreshes the other widgets showing the same care/sleep/meal state.
+- Home: hero deadline reads "By midnight"; Care & sleep panel buttons wired to real sleep start/stop.
 ## 2.69.0 (build 269)
 - Visual kit applied: Home rebuilt — rank crest + XP rail identity row, Today score (weighted, unknown components excluded) with 7-day week strip, compact calories eaten/burned panel (Samsung Health via Health Connect), one next-action hero card (quest → care → plan complete) with kit crystal art, routine strip (Log meal · Brush AM/PM one-tap · Bedtime).
 - Five tabs in kit order Home · Quests · Training · Nutrition · System with kit icons; header chevron brand mark and Space Grotesk display wordmark; Tabler MIT + Space Grotesk OFL notices shipped offline.
